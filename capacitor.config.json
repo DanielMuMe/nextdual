@@ -1,0 +1,6 @@
+{
+  "appId": "com.miempresa.webview",
+  "appName": "MiApp",
+  "webDir": "out",
+  "bundledWebRuntime": false
+}
